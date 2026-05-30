@@ -1,0 +1,49 @@
+body {
+    background: #f4f7fb;
+}
+
+.login-bg {
+    background: linear-gradient(135deg, #0d6efd, #6f42c1);
+}
+
+.login-card {
+    width: 100%;
+    max-width: 430px;
+    border: 0;
+    border-radius: 18px;
+}
+
+.dashboard-card {
+    min-height: 150px;
+    border-radius: 16px;
+}
+
+.estado-box {
+    background: #f8f9fa;
+    border: 1px solid #e9ecef;
+    border-radius: 14px;
+    padding: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.estado-box strong {
+    font-size: 1.8rem;
+}
+
+.table td {
+    vertical-align: middle;
+}
+
+.estado-select {
+    width: 140px;
+}
+
+.card {
+    border-radius: 16px;
+}
+
+.btn {
+    border-radius: 10px;
+}
